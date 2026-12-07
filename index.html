@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Name | Data Scientist</title>
+<meta name="description" content="Data scientist building end-to-end ML systems with Python, SQL and deployment.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f6f7f3;
+    --ink: #1c2321;
+    --muted: #5b6662;
+    --line: #d9ded8;
+    --panel: #ffffff;
+    --accent: #1f6f5c;      /* deep teal: links, buttons */
+    --accent-ink: #ffffff;
+    --pass: #1f6f5c;
+    --base: #aab3ae;        /* baseline bar */
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #111715; --ink: #e8eeea; --muted: #9aa7a1; --line: #2a3430;
+      --panel: #18211e; --accent: #5fc4a8; --accent-ink: #0c1311;
+      --pass: #5fc4a8; --base: #4a5752;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.6 "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  a { color: var(--accent); }
+  a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 20px; }
+
+  nav { border-bottom: 1px solid var(--line); }
+  nav .wrap { display: flex; gap: 22px; align-items: center; padding-top: 14px; padding-bottom: 14px; flex-wrap: wrap; }
+  nav strong { margin-right: auto; font-family: "Fraunces", Georgia, serif; font-size: 1.1rem; }
+  nav a { text-decoration: none; color: var(--ink); font-weight: 500; }
+  nav a:hover { color: var(--accent); }
+
+  /* Hero: the result comes first, then the person */
+  .hero { padding: 64px 0 40px; }
+  .hero h1 {
+    font-family: "Fraunces", Georgia, serif; font-weight: 800;
+    font-size: clamp(2rem, 5.5vw, 3.4rem); line-height: 1.1; margin: 0 0 18px; max-width: 18em;
+  }
+  .hero p.sub { color: var(--muted); font-size: 1.1rem; max-width: 40em; margin: 0 0 26px; }
+  .btn {
+    display: inline-block; padding: 10px 18px; border-radius: 6px; font-weight: 600;
+    text-decoration: none; border: 1.5px solid var(--accent); margin: 0 10px 10px 0;
+  }
+  .btn.primary { background: var(--accent); color: var(--accent-ink); }
+  .btn.ghost { color: var(--accent); }
+
+  section { padding: 44px 0; border-top: 1px solid var(--line); }
+  h2 { font-family: "Fraunces", Georgia, serif; font-size: 1.7rem; margin: 0 0 22px; }
+
+  /* Projects */
+  .project { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 24px; margin-bottom: 22px; }
+  .project h3 { margin: 0 0 6px; font-size: 1.25rem; }
+  .project .problem { margin: 0 0 16px; color: var(--muted); max-width: 60ch; }
+  .project img { width: 100%; height: auto; border-radius: 6px; border: 1px solid var(--line); margin-bottom: 16px; background: var(--bg); min-height: 120px; }
+  .metrics { margin: 0 0 16px; }
+  .metric { display: grid; grid-template-columns: 110px 1fr 56px; align-items: center; gap: 10px; font-size: .92rem; margin: 6px 0; }
+  .bar { height: 10px; background: var(--line); border-radius: 5px; overflow: hidden; }
+  .bar span { display: block; height: 100%; background: var(--pass); }
+  .bar span.base { background: var(--base); }
+  .stack { display: flex; flex-wrap: wrap; gap: 6px; padding: 0; list-style: none; margin: 0 0 16px; }
+  .stack li { font-size: .82rem; padding: 2px 10px; border: 1px solid var(--line); border-radius: 99px; color: var(--muted); }
+  .links a { margin-right: 18px; font-weight: 600; }
+
+  /* Skills */
+  .skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; }
+  .skills h3 { margin: 0 0 6px; font-size: 1rem; }
+  .skills p { margin: 0; color: var(--muted); }
+
+  footer { padding: 36px 0 60px; border-top: 1px solid var(--line); color: var(--muted); }
+  footer a { margin-right: 18px; font-weight: 600; }
+
+  @media (max-width: 560px) { .metric { grid-template-columns: 90px 1fr 48px; } }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <strong>Your Name</strong>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<main>
+  <header class="hero wrap">
+    <!-- EDIT: one sentence, a result, not "aspiring data scientist" -->
+    <h1>I build ML models that predict customer churn and ship them as working apps.</h1>
+    <p class="sub">Data scientist skilled in Python, SQL and scikit-learn. Every project below has a live demo, clean code and a written case study.</p>
+    <a class="btn primary" href="#projects">See projects</a>
+    <a class="btn ghost" href="resume.pdf">Download resume</a>
+  </header>
+
+  <section id="projects">
+    <div class="wrap">
+      <h2>Projects</h2>
+
+      <!-- PROJECT 1: copy this whole block for each project (keep to 3 or 4) -->
+      <article class="project">
+        <h3>Customer Churn Predictor</h3>
+        <p class="problem">A telecom company loses customers without warning. This model flags the customers most likely to leave so the retention team can call them first.</p>
+
+        <!-- EDIT: replace with a screenshot or GIF of your app -->
+        <img src="assets/img/churn.png" alt="Screenshot of the churn prediction app showing a probability score" loading="lazy">
+
+        <!-- EDIT: bar width = score * 100. Always show a baseline next to your model -->
+        <div class="metrics" aria-label="Recall: baseline 52 percent, final model 87 percent">
+          <div class="metric"><span>Baseline</span><div class="bar"><span class="base" style="width:52%"></span></div><span>52%</span></div>
+          <div class="metric"><span>Final model</span><div class="bar"><span style="width:87%"></span></div><span>87%</span></div>
+          <small style="color:var(--muted)">Recall on the churn class, held-out test set. Baseline: logistic regression.</small>
+        </div>
+
+        <ul class="stack">
+          <li>Python</li><li>pandas</li><li>XGBoost</li><li>SQL</li><li>Streamlit</li><li>Docker</li>
+        </ul>
+        <div class="links">
+          <a href="https://yourapp.streamlit.app">Live demo</a>
+          <a href="https://github.com/YOURNAME/churn-prediction">Code</a>
+          <a href="https://github.com/YOURNAME/churn-prediction#readme">Case study</a>
+        </div>
+      </article>
+      <!-- END PROJECT 1 -->
+
+      <article class="project">
+        <h3>Sales Analytics with SQL</h3>
+        <p class="problem">Which products and regions drive revenue, and where is growth slowing? Window functions and CTEs answer this from a raw orders table.</p>
+        <ul class="stack"><li>SQL</li><li>MS SQL Server</li><li>Power BI</li></ul>
+        <div class="links">
+          <a href="https://github.com/YOURNAME/sales-sql-analysis">Code</a>
+          <a href="https://github.com/YOURNAME/sales-sql-analysis#readme">Case study</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <h2>Skills</h2>
+      <div class="skills">
+        <div><h3>Languages</h3><p>Python, SQL</p></div>
+        <div><h3>Data and ML</h3><p>pandas, NumPy, scikit-learn, XGBoost</p></div>
+        <div><h3>Deployment</h3><p>Streamlit, FastAPI, Docker, GitHub Actions</p></div>
+        <div><h3>Tools</h3><p>Git, VS Code, Jupyter</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <h2>About</h2>
+      <!-- EDIT: 3 to 4 sentences: who you are, what you build, what you want next -->
+      <p style="max-width:60ch">I'm a final-year student focused on turning data into decisions. I like projects where a model ends up in front of a real user. I'm looking for a data science role where I can own a problem from raw data to deployment.</p>
+    </div>
+  </section>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <a href="mailto:you@example.com">you@example.com</a>
+    <a href="https://github.com/YOURNAME">GitHub</a>
+    <a href="https://linkedin.com/in/YOURNAME">LinkedIn</a>
+  </div>
+</footer>
+
+</body>
+</html>
